@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-server-toolkit"
+version = "0.1.0"
+description = "Educational, from-scratch MCP-style tool server: JSON-RPC 2.0, schema validation, tools/resources/prompts, stdio + in-process transports. Not the official MCP SDK."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Akshaya Narayandas" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["mcp_toolkit"]
